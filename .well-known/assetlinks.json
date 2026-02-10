@@ -1,0 +1,11 @@
+[{
+      "relation": [
+        "delegate_permission/common.handle_all_urls",
+        "delegate_permission/common.use_as_origin"
+      ],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.lifequestjournal.app",
+        "sha256_cert_fingerprints": ["E2:57:76:3F:12:5D:9E:CA:36:47:15:C7:3F:4C:57:B3:83:93:22:A9:7E:49:5C:69:AE:E8:F1:4E:92:56:BB:B0"]
+      }
+    }]
